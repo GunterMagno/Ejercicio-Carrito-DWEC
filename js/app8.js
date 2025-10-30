@@ -9,13 +9,13 @@ let articulosCarrito = []
 
 // Busca si hay articulos guardados de anteriores sesiones
 document.addEventListener('DOMContentLoaded', () => {
-    articulosCarrito = JSON.parse(localStorage.getItem('carritos')) || [];
+    articulosCarrito = JSON.parse(localStorage.getItem('articulosCarrito')) || [];
     carritoHTML();  // Carga el carrito con los articulos
 });
 
 // Guarda en localStorage el array con los articulos del carrito
 function guardarArticulos() {
-    localStorage.setItem('carritos', JSON.stringify(articulosCarrito))
+    localStorage.setItem('articulosCarrito', JSON.stringify(articulosCarrito))
 }
 
 //  *** Listeners *** 
